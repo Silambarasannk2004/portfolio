@@ -1,0 +1,162 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>My Portfolio</title>
+  <link rel="stylesheet" href="style.css" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+
+  <style>
+    /* ===== Section Titles ===== */
+    .section-title {
+      text-align: center;
+      font-size: 20px;
+      font-weight: 600;
+      margin-bottom: 20px;
+      letter-spacing: 1px;
+      text-transform: uppercase;
+    }
+
+    /* Animating text color */
+    .animated-name {
+      color: #00f7ff;  /* only text animation color */
+    }
+  </style>
+</head>
+<body>
+
+<header>
+  <div class="header-container">
+    <div class="logo"><a href="#home">SILAMBARASAN</a></div>
+    <nav class="navbar">
+      <a href="#home">Home</a>
+      <a href="#about">About</a>
+      <a href="#education">Education</a>
+      <a href="#projects">Projects</a>
+      <a href="#skills">Skills</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </div>
+</header>
+
+<div class="intro" id="home">
+  <div class="intro-text">
+    <h1>Hello, I'm <span class="animated-name" id="animated-text">Silambarasan</span></h1>
+    <p>B.Tech IT | Web Design | Professional Video Editor | UI & UX Design</p>
+    <div class="social-icons"> 
+      <a href="https://www.linkedin.com/in/silambarasan-n-k-b887192a8" target="_blank"><i class="fab fa-linkedin"></i></a>
+      <a href="https://github.com/Silambarasannk2004" target="_blank"><i class="fab fa-github"></i></a>
+      <a href="https://www.instagram.com/blue_prince_63" target="_blank"><i class="fab fa-instagram"></i></a>
+    </div>
+  </div>
+  <div class="intro-image">
+    <img src="images/Profile.jpg" alt="Profile Picture">
+  </div>
+  <div class="read-more-btn">
+    <a href="#about">Read More</a>
+  </div>
+</div>
+
+<section id="about" class="about">
+  <h2 class="section-title">About Me</h2>
+  <div class="about-details">
+    <p>
+     Hi, I’m Silambarasan.  
+     I’m an enthusiastic and creative individual with a passion for Web Designing using HTML, CSS, and JavaScript, along with a keen interest in UI/UX design.  
+     Beyond coding, I’m a professional video editor skilled in Adobe Premiere Pro and CapCut, where I create impactful and engaging content.  
+     I also have skills in Tally ERP 9, MS Excel, and PowerPoint, plus a solid foundation in Python and Java.  
+     My goal is to combine my technical expertise and creative mindset to design meaningful digital experiences.
+    </p>
+  </div>
+</section>
+
+<section class="education" id="education">
+  <h2 class="section-title">Education</h2>
+  <ul class="education-list">
+    <li class="edu-item">
+      <h3>Bachelor of Technology in Information Technology</h3>
+      <p>Dhirajlal Gandhi College of Technology, 2021 - 2025</p>
+    </li>
+    <li class="edu-item">
+      <h3>Higher Secondary Education</h3>
+      <p>Sri Vidya Bharathi Higher Secondary School, 2019 - 2021</p>
+    </li>
+    <li class="edu-item">
+      <h3>SSLC</h3>
+      <p>Sri Vidya Bharathi Higher Secondary School, 2018 - 2019</p>
+    </li>
+  </ul>
+</section>
+
+<section class="projects" id="projects">
+  <h2 class="section-title">Projects</h2>
+  <div class="projects-flow">
+    <div class="project-node">
+      <h3>Face Recognition System</h3>
+      <p>Real-time face recognition project using Python, OpenCV, and machine learning. Implemented image preprocessing, feature extraction, and classification for robust recognition.</p>
+    </div>
+    <div class="project-node">
+      <h3>Student Management System</h3>
+      <p>Python & MySQL-based system for managing student records, attendance, and marks with a user-friendly interface for efficient data handling and reporting.</p>
+    </div>
+    <div class="project-node">
+      <h3>Web App Using React.js</h3>
+      <p>Developed a responsive React.js web app with routing, state management, and API integration. Focused on delivering smooth UI/UX and real-time data interaction.</p>
+    </div>
+  </div>
+</section>
+
+<section class="skills" id="skills">
+  <h2 class="section-title">Skills</h2>
+  <div class="skills-container">
+    <div class="skills-row">
+      <div class="skill-box">HTML & CSS</div>
+      <div class="skill-box">Video Editing</div>
+      <div class="skill-box">Python</div>
+    </div>
+    <div class="skills-row center-row">
+      <div class="skill-box">Java Basic</div>
+      <div class="skill-box">Excel</div>
+      <div class="skill-box">Tally EXP 9</div>
+    </div>
+  </div>
+</section>
+
+<section class="contact" id="contact">
+  <h2 class="section-title">Contact</h2>
+  
+  <div class="contact-container">
+    <!-- Left Side -->
+    <div class="contact-info">
+      <h3>Get in Touch</h3>
+      <p><strong>Email:</strong> silambarasannk27@gmail.com</p>
+      <p><strong>Phone:</strong> +91 8300763604</p>
+      <p><strong>Address:</strong> Salem, Tamil Nadu</p>
+    </div>
+
+    <!-- Right Side (Form) -->
+    <div class="contact-form">
+      <h3>Message Me</h3>
+      <form action="https://formsubmit.co/silambarasannk27@gmail.com" method="POST">
+        <!-- Disable CAPTCHA -->
+        <input type="hidden" name="_captcha" value="false">
+        <!-- Redirect to Thank You page -->
+        <input type="hidden" name="_next" value="thankyou.html">
+
+        <input type="text" name="name" placeholder="Your Name" required>
+        <input type="email" name="email" placeholder="Your Email" required>
+        <textarea name="message" rows="5" placeholder="Type your message here..." required></textarea>
+        <button type="submit">Send Message</button>
+      </form>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <p>© 2025 Silambarasan | Portfolio</p>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
